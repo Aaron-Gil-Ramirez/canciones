@@ -19,6 +19,6 @@ Express, Prisma, SQLite · React, Vite · Git, GitHub, Render
 Ver backend/.env.example y frontend/.env.example (sin valores secretos).
  
 ## Despliegue
-- Frontend: https://...onrender.com
-- API:      https://...onrender.com
+- Frontend: https://canciones-web.onrender.com
+- API:      https://canciones-api-wz0c.onrender.com
 - Nota: la base de datos SQLite del plan gratuito es efímera.
